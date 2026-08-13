@@ -1,0 +1,14 @@
+SITE DE ELETIVAS 2026.2
+Centro Educa Mais Prof.ª Isabel Castro Viana
+
+COMO USAR
+1. Abra o arquivo index.html no navegador para visualizar o site.
+2. Para publicar, envie toda a pasta (index.html, styles.css, script.js e a pasta assets) para a hospedagem.
+3. Não altere a estrutura da pasta assets sem atualizar os caminhos no index.html.
+
+CONTEÚDO ATUAL
+O site contém 8 eletivas: Wilker, Regivane, Marcello, Genival, Fátima, Marlos, Luciana e Franciane.
+A eletiva do Prof. Antonilson não foi incluída por enquanto, conforme solicitado.
+
+FORMULÁRIOS
+Os botões "Escolher esta eletiva" já apontam para os links do Google Forms fornecidos.

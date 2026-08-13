@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b66b2" />
+  <meta name="description" content="Escolha sua Eletiva de Base 2026.2 do Centro Educa Mais Prof.ª Isabel Castro Viana." />
+  <title>Eletivas de Base 2026.2 | Centro Educa Mais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Página inicial">
+        <img src="assets/logo-escola.png" alt="Logo do Centro Educa Mais Prof.ª Isabel Castro Viana" />
+        <span>Centro Educa Mais</span>
+      </a>
+      <a class="nav-link" href="#eletivas">Ver eletivas</a>
+    </nav>
+
+    <div id="inicio" class="hero-content container">
+      <div class="hero-copy">
+        <span class="eyebrow">ELETIVAS DE BASE • 2026.2</span>
+        <h1>Escolha a eletiva que tem mais a ver com você.</h1>
+        <p>Conheça as propostas, veja os cartazes preparados pelos professores e, quando decidir, clique em <strong>Escolher esta eletiva</strong> para acessar o formulário de inscrição.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#eletivas">Conhecer as eletivas</a>
+          <span class="hero-note">9 opções disponíveis nesta página</span>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <img src="assets/logo-escola.png" alt="" />
+        <div>
+          <strong>Centro Educa Mais</strong>
+          <span>Prof.ª Isabel Castro Viana</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="steps container" aria-label="Como escolher">
+      <article><span>1</span><div><strong>Conheça</strong><small>Leia a descrição de cada proposta.</small></div></article>
+      <article><span>2</span><div><strong>Veja o cartaz</strong><small>Abra a arte completa para conferir os detalhes.</small></div></article>
+      <article><span>3</span><div><strong>Escolha</strong><small>Acesse o Google Forms da eletiva desejada.</small></div></article>
+    </section>
+
+    <section id="eletivas" class="section container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow dark">ESCOLHA SUA EXPERIÊNCIA</span>
+          <h2>Eletivas disponíveis</h2>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">Pesquisar eletiva</span>
+          <input id="search" type="search" placeholder="Pesquisar por nome ou professor..." autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="cards" class="cards">
+        <article class="elective-card" data-search="cineciência ciencia ficção filmes cinema wilker">
+          <button class="poster" data-image="assets/wilker.jpeg" data-title="CINECIÊNCIA" aria-label="Abrir cartaz da eletiva CINECIÊNCIA">
+            <img src="assets/wilker.jpeg" alt="Cartaz da eletiva CINECIÊNCIA" loading="lazy" />
+          </button>
+          <div class="card-body">
+            <p class="teacher">Prof. Wilker</p>
+            <h3>CINECIÊNCIA</h3>
+            <p class="subtitle">A Ciência por Trás da Ficção</p>
+            <p class="description">Explore conceitos científicos presentes em filmes e histórias de ficção. Uma eletiva para assistir, discutir e descobrir a ciência por trás do cinema.</p>
+            <div class="card-actions">
+              <button class="btn btn-secondary open-poster" data-image="assets/wilker.jpeg" data-title="CINECIÊNCIA">Ver cartaz</button>
+              <a class="btn btn-primary" href="https://forms.gle/XLf2FAnS4Ymf9icL8" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="elective-card" data-search="ervilha dna hereditariedade genética genes regivane">
+          <button class="poster" data-image="assets/regivane.jpeg" data-title="Da Ervilha ao DNA" aria-label="Abrir cartaz da eletiva Da Ervilha ao DNA">
+            <img src="assets/regivane.jpeg" alt="Cartaz da eletiva Da Ervilha ao DNA" loading="lazy" />
+          </button>
+          <div class="card-body">
+            <p class="teacher">Prof.ª Regivane</p>
+            <h3>Da Ervilha ao DNA</h3>
+            <p class="subtitle">Desvendando os Segredos da Hereditariedade</p>
+            <p class="description">Descubra como funcionam os genes, o DNA e a hereditariedade, conectando curiosidades da genética às características que fazem parte da nossa vida.</p>
+            <div class="card-actions">
+              <button class="btn btn-secondary open-poster" data-image="assets/regivane.jpeg" data-title="Da Ervilha ao DNA">Ver cartaz</button>
+              <a class="btn btn-primary" href="https://forms.gle/MWdBzegvewFzcxqk9" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="elective-card" data-search="ai inteligência artificial maquinas machine learning tecnologia marcello">
+          <button class="poster" data-image="assets/marcello.jpeg" data-title="AI: The Fun Minds of Machines" aria-label="Abrir cartaz da eletiva AI: The Fun Minds of Machines">
+            <img src="assets/marcello.jpeg" alt="Cartaz da eletiva AI: The Fun Minds of Machines" loading="lazy" />
+          </button>
+          <div class="card-body">
+            <p class="teacher">Prof. Marcello</p>
+            <h3>AI: The Fun Minds of Machines</h3>
+            <p class="subtitle">Tecnologia e Inteligência Artificial</p>
+            <p class="description">Conheça de forma leve e prática o mundo da Inteligência Artificial e explore como as máquinas aprendem, reconhecem padrões e resolvem problemas.</p>
+            <div class="card-actions">
+              <button class="btn btn-secondary open-poster" data-image="assets/marcello.jpeg" data-title="AI: The Fun Minds of Machines">Ver cartaz</button>
+              <a class="btn btn-primary" href="https://forms.gle/m9fFBqvXRvqBeTiR9" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="elective-card" data-search="capitalismo dinheiro moedas raras consumo inflação trabalho investimento globalização genival">
+          <button class="poster" data-image="assets/genival.jpeg" data-title="O Capitalismo e Eu" aria-label="Abrir cartaz da eletiva O Capitalismo e Eu">
+            <img src="assets/genival.jpeg" alt="Cartaz da eletiva O Capitalismo e Eu" loading="lazy" />
+          </button>
+          <div class="card-body">
+            <p class="teacher">Prof. Genival</p>
+            <h3>O Capitalismo e Eu</h3>
+            <p class="subtitle">As relações de dinheiro e moedas raras</p>
+            <p class="description">Entenda como dinheiro e capitalismo aparecem no cotidiano. A proposta aborda consumo, desigualdades, inflação, trabalho, investimento, globalização e histórias de moedas raras.</p>
+            <div class="card-actions">
+              <button class="btn btn-secondary open-poster" data-image="assets/genival.jpeg" data-title="O Capitalismo e Eu">Ver cartaz</button>
+              <a class="btn btn-primary" href="https://forms.gle/pgBCYreTHgBcp7Gg8" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="elective-card" data-search="liga justiça filosofia sociologia ética cidadania liberdade sociedade fátima fatima">
+          <button class="poster" data-image="assets/fatima.jpeg" data-title="Liga da Justiça" aria-label="Abrir cartaz da eletiva Liga da Justiça">
+            <img src="assets/fatima.jpeg" alt="Cartaz da eletiva Liga da Justiça" loading="lazy" />
+          </button>
+          <div class="card-body">
+            <p class="teacher">Prof.ª Fátima</p>
+            <h3>Liga da Justiça</h3>
+            <p class="subtitle">Justiça, a condição da vida em sociedade</p>
+            <p class="description">Uma eletiva para discutir justiça, cidadania, ética, liberdade e sociedade, conectando Filosofia e Sociologia a situações e desafios da vida real.</p>
+            <div class="card-actions">
+              <button class="btn btn-secondary open-poster" data-image="assets/fatima.jpeg" data-title="Liga da Justiça">Ver cartaz</button>
+              <a class="btn btn-primary" href="https://forms.gle/vefcwmWADuHzTqvM7" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="elective-card" data-search="quatro linhas esportes alternativos badminton vôlei volei basquete handebol marlos">
+          <button class="poster" data-image="assets/marlos.jpeg" data-title="Para Além das Quatro Linhas" aria-label="Abrir cartaz da eletiva Para Além das Quatro Linhas">
+            <img src="assets/marlos.jpeg" alt="Cartaz da eletiva Para Além das Quatro Linhas" loading="lazy" />
+          </button>
+          <div class="card-body">
+            <p class="teacher">Prof. Marlos</p>
+            <h3>Para Além das Quatro Linhas</h3>
+            <p class="subtitle">O Universo dos Esportes Alternativos</p>
+            <p class="description">Amplie suas experiências esportivas com modalidades além do futebol e futsal, como badminton, vôlei, basquete e handebol, valorizando diversidade e colaboração.</p>
+            <div class="card-actions">
+              <button class="btn btn-secondary open-poster" data-image="assets/marlos.jpeg" data-title="Para Além das Quatro Linhas">Ver cartaz</button>
+              <a class="btn btn-primary" href="https://forms.gle/uHnfFUEVqqDfa94JA" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="elective-card" data-search="lentes memória literatura fotografia conceição evaristo luciana">
+          <button class="poster" data-image="assets/luciana.png" data-title="Lentes da Memória" aria-label="Abrir cartaz da eletiva Lentes da Memória">
+            <img src="assets/luciana.png" alt="Cartaz da eletiva Lentes da Memória" loading="lazy" />
+          </button>
+          <div class="card-body">
+            <p class="teacher">Prof.ª Luciana</p>
+            <h3>Lentes da Memória</h3>
+            <p class="subtitle">Literatura e Fotografia em Diálogo</p>
+            <p class="description">Literatura e fotografia se encontram para contar histórias, preservar memórias e valorizar identidades. Leia, reflita, fotografe e crie narrativas.</p>
+            <div class="card-actions">
+              <button class="btn btn-secondary open-poster" data-image="assets/luciana.png" data-title="Lentes da Memória">Ver cartaz</button>
+              <a class="btn btn-primary" href="https://forms.gle/RfyZxEXSxpo33htSA" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+
+
+        <article class="elective-card" data-search="meu dinheiro tem valor educação financeira finanças planejamento gastos antonilson">
+          <div class="poster poster-placeholder" aria-label="Cartaz da eletiva Meu Dinheiro Tem Valor ainda não disponível">
+            <div class="placeholder-content">
+              <span class="placeholder-icon">💰</span>
+              <strong>Meu Dinheiro Tem Valor</strong>
+              <small>Cartaz em breve</small>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="teacher">Prof. Antonilson</p>
+            <h3>Meu Dinheiro Tem Valor</h3>
+            <p class="subtitle">Educação financeira para o dia a dia</p>
+            <p class="description">Aprenda a cuidar melhor do dinheiro, planejar gastos e tomar decisões financeiras mais conscientes. Uma eletiva voltada para escolhas responsáveis e organização financeira no cotidiano.</p>
+            <div class="card-actions single-action">
+              <a class="btn btn-primary" href="https://forms.gle/AGMrLcBFyTieaQmj9" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="elective-card" data-search="direito projeto vida júri juri cidadania ética carreira franciane">
+          <button class="poster" data-image="assets/franciane.jpeg" data-title="Conhecendo o Curso de Direito" aria-label="Abrir cartaz da eletiva Conhecendo o Curso de Direito">
+            <img src="assets/franciane.jpeg" alt="Cartaz da eletiva Conhecendo o Curso de Direito" loading="lazy" />
+          </button>
+          <div class="card-body">
+            <p class="teacher">Prof.ª Franciane</p>
+            <h3>Conhecendo o Curso de Direito</h3>
+            <p class="subtitle">Impulsionando seu Projeto de Vida</p>
+            <p class="description">Conheça a área do Direito, suas profissões e possibilidades, com experiências ligadas à cidadania, ética, projeto de vida, júri simulado e carreiras jurídicas.</p>
+            <div class="card-actions">
+              <button class="btn btn-secondary open-poster" data-image="assets/franciane.jpeg" data-title="Conhecendo o Curso de Direito">Ver cartaz</button>
+              <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdsdVAGr-Qe6ZMWbZ5RfUwOFMy9dj05Q0WKsohEnx_iqIji5g/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Escolher esta eletiva</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="emptyState" class="empty-state" hidden>Nenhuma eletiva encontrada com esse termo.</p>
+    </section>
+
+    <section class="notice-wrap">
+      <div class="notice container">
+        <div>
+          <span class="eyebrow dark">ANTES DE ENVIAR</span>
+          <h2>Escolha com atenção.</h2>
+          <p>Leia as propostas e converse com seus colegas e professores se tiver dúvidas. Ao clicar no botão de escolha, você será direcionado ao formulário da eletiva.</p>
+        </div>
+        <a class="btn btn-primary" href="#eletivas">Voltar às eletivas</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <img src="assets/logo-escola.png" alt="Logo da escola" />
+      <div>
+        <strong>Centro Educa Mais Prof.ª Isabel Castro Viana</strong>
+        <span>Eletivas de Base • 2026.2</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="posterModal" class="modal">
+    <div class="modal-head">
+      <strong id="modalTitle">Cartaz da eletiva</strong>
+      <button id="closeModal" class="close" aria-label="Fechar cartaz">×</button>
+    </div>
+    <div class="modal-body">
+      <img id="modalImage" src="" alt="" />
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
